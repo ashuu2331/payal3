@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: linear-gradient(to bottom, #ffd6e7, #fff0f5);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Music button */
+.music-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1000;
+}
+
+/* Main */
+.main {
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #ff1493;
+    font-size: 3em;
+}
+
+.subtitle {
+    color: #ff4fa3;
+    margin-bottom: 40px;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    width: 85%;
+    margin: auto;
+}
+
+.photo {
+    background: white;
+    padding: 12px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(255, 105, 180, 0.2);
+    transform: rotate(-2deg);
+    transition: 0.3s;
+}
+
+.photo:hover {
+    transform: scale(1.05) rotate(0deg);
+}
+
+.photo img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.photo p {
+    color: #ff1493;
+    margin-top: 10px;
+}
+
+/* Love Button */
+.love-btn {
+    margin: 50px 0;
+    padding: 15px 30px;
+    border: none;
+    background: #ff69b4;
+    color: white;
+    border-radius: 30px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+/* Popup */
+.popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 182, 193, 0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-box {
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    color: #ff1493;
+    animation: pop 0.4s ease;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.7);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+/* Hearts */
+.hearts span {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: pink;
+    transform: rotate(45deg);
+    animation: float 10s linear infinite;
+}
+
+.hearts span::before,
+.hearts span::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: pink;
+    border-radius: 50%;
+}
+
+.hearts span::before {
+    top: -10px;
+}
+
+.hearts span::after {
+    left: -10px;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh) rotate(45deg);
+    }
+    to {
+        transform: translateY(-10vh) rotate(45deg);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 2.2em;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+}

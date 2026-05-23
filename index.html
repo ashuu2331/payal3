@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Music -->
+    <audio autoplay loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" onclick="document.querySelector('audio').play()">
+        chose this song for a reason🎶
+    </button>
+
+    <!-- Floating hearts -->
+    <div class="hearts"></div>
+
+    <!-- Main -->
+    <div class="main">
+
+        <h1>Our little and cuteee dateee 💕</h1>
+
+        <p class="subtitle">
+            Every single picture of us, is like my favorite memoryyy hehe 🌸
+        </p>
+
+        <!-- Photo Grid -->
+        <div class="gallery">
+
+            <div class="photo">
+                <img src="pic1.jpg">
+                <p>My lil baby 💖</p>
+            </div>
+
+            <div class="photo">
+                <img src="pic2.jpg">
+                <p>The prettiesttt girl eveerrr 🌷</p>
+            </div>
+
+            <div class="photo">
+                <img src="pic3.jpg">
+                <p>My whole worldd ✨</p>
+            </div>
+
+            <div class="photo">
+                <img src="pic4.jpg">
+                <p>and obviously my Princessss 💞</p>
+            </div>
+
+        </div>
+
+        <button class="love-btn" onclick="showLetter()">
+            A small lil message 💌
+        </button>
+
+    </div>
+
+    <!-- Popup -->
+    <div id="letter" class="popup">
+
+        <div class="popup-box">
+
+            <h2>To my dear Princess 💗</h2>
+
+            <p>
+                Thank you for existing baby, for making me feel special.  
+                Thank you for loving me, understanding me, supporting me,
+                staying with me and making life feel so much better and beautiful. 
+                you are one of the main reason i never give up and always give my best,
+                one of the most amazing if not the most amazing girl right up there with our moms, muahhh💕
+
+                No matter how far we are, what the world puts up against us
+                you’ll always be my love.
+                i promise to be there by your side anytime of our livess,
+                cuz me and you are gonna be together foreverrrr hehe
+                anyways, I LOVE YOU MY SWEEETHEARTTT, wil always do my best
+                to keep you happy and special.
+                and YOU ARE THE BEST THING TO EVER HAPPEN TO ME 🌸
+            </p>
+
+            <button onclick="closeLetter()">alright bubyee thats all for now, hehe 💖</button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
